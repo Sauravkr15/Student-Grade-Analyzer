@@ -1,0 +1,54 @@
+
+===== STUDENT GRADE ANALYZER =====
+1. Add Student
+2. View All Student Reports
+3. Exit
+Enter your choice: Enter student name: Enter roll number: Enter marks in English: Enter marks in Mathematics: Enter marks in Science: Enter marks in Computer: Enter marks in Hindi: 
+Student record added successfully!
+
+========================================
+       STUDENT PERFORMANCE REPORT
+========================================
+Name: Demo Student
+Roll Number: 101
+----------------------------------------
+English        : 78
+Mathematics    : 92
+Science        : 85
+Computer       : 95
+Hindi          : 80
+----------------------------------------
+Total Marks: 430 / 500
+Percentage: 86.00%
+Grade: A
+Result: Pass
+========================================
+
+===== STUDENT GRADE ANALYZER =====
+1. Add Student
+2. View All Student Reports
+3. Exit
+Enter your choice: 
+========================================
+       STUDENT PERFORMANCE REPORT
+========================================
+Name: Demo Student
+Roll Number: 101
+----------------------------------------
+English        : 78
+Mathematics    : 92
+Science        : 85
+Computer       : 95
+Hindi          : 80
+----------------------------------------
+Total Marks: 430 / 500
+Percentage: 86.00%
+Grade: A
+Result: Pass
+========================================
+
+===== STUDENT GRADE ANALYZER =====
+1. Add Student
+2. View All Student Reports
+3. Exit
+Enter your choice: Thank you for using Grade Analyzer!
